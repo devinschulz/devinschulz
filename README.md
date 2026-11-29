@@ -10,12 +10,12 @@
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Using React Component Variants to Compose CSS Classes](https://devinschulz.com/using-react-component-variants-to-compose-css-classes/)
-- [My Definition of a First-Class Pull Request](https://devinschulz.com/my-definition-of-a-first-class-pull-request/)
-- [Handling an Event Callback Once](https://devinschulz.com/handling-an-event-callback-once/)
-- [Rename Fields by Using Aliases in GraphQL](https://devinschulz.com/rename-fields-by-using-aliases-in-graphql/)
-- [Filter Out Multiple Console Messages in Google Chrome](https://devinschulz.com/filter-out-multiple-console-messages-in-google-chrome/)
-- [Restrictions While Styling Visited Links](https://devinschulz.com/restrictions-while-styling-visited-links/)
+- [Virtualizing Long Lists with TanStack Virtual](https://devinschulz.com/blog/virtualizing-long-lists-with-tanstack-virtual/)
+- [Playing Around With CSS Functions](https://devinschulz.com/blog/playing-around-with-css-functions/)
+- [Highlighting Text Without Wrapping It](https://devinschulz.com/blog/highlighting-text-without-wrapping-it-in-spans/)
+- [Rendering Markdown While It&#39;s Still Streaming](https://devinschulz.com/blog/rendering-markdown-while-streaming/)
+- [Building a Chat Interface That Doesn&#39;t Fight Your Scroll Position](https://devinschulz.com/blog/building-a-chat-interface-that-doesnt-fight-your-scroll-position/)
+- [Reflecting on Twelve Years of Remote Work](https://devinschulz.com/blog/reflecting-on-twelve-years-of-remote-work/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
