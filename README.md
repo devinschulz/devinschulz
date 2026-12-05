@@ -10,12 +10,12 @@
 ### Blogs posts
 
 <!-- BLOG-POST-LIST:START -->
+- [When Tomorrow Is Only 23 Hours Away](https://devinschulz.com/blog/when-tomorrow-is-only-23-hours-away/)
 - [Choosing Theme Colors With light-dark&lpar;&rpar;](https://devinschulz.com/blog/choosing-theme-colors-with-light-dark/)
 - [Virtualizing Long Lists with TanStack Virtual](https://devinschulz.com/blog/virtualizing-long-lists-with-tanstack-virtual/)
 - [Playing Around With CSS Functions](https://devinschulz.com/blog/playing-around-with-css-functions/)
 - [Highlighting Text Without Wrapping It](https://devinschulz.com/blog/highlighting-text-without-wrapping-it-in-spans/)
 - [Rendering Markdown While It&#39;s Still Streaming](https://devinschulz.com/blog/rendering-markdown-while-streaming/)
-- [Building a Chat Interface That Doesn&#39;t Fight Your Scroll Position](https://devinschulz.com/blog/building-a-chat-interface-that-doesnt-fight-your-scroll-position/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
